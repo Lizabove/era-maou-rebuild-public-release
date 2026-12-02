@@ -1,6 +1,6 @@
 # 魔王 Redux
 
-运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.1**）。
+运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.2**）。
 
 > **成人内容提示**：本游戏包含成人向描写与调教内容，仅供成年人游玩。
 
