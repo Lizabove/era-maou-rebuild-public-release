@@ -80,8 +80,12 @@
 
 ### 许可证与开源声明
 
-- **游戏脚本与魔改内容**：暂未声明开源许可证。
-- **EraElectron 引擎**：运行引擎 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 以 **GPL-2.0** 许可证发布。
+- **EraElectron 魔改引擎（`resources/app.asar`）与 SDK（`game/ere/era-electron.js`）**：
+  - 本作所搭载的运行引擎基于 [EraElectron](https://gitgud.io/umaera/engine/era-electron) `v5.0.0`（原作者：UmaERA / 黑奴队长）进行第三方修改（`era-electron-maou-fork`，含现代双栏 UI 外壳、自定义指针、右键长按快进与运行期健壮性加固）。
+  - 依据原版许可证，修改版引擎及编入 `app.asar` 的渲染层界面代码整体以 **GNU General Public License v2.0（`GPL-2.0-only`）** 开源发布，不提供任何担保。完整许可证文本见发行包与本仓库根目录的 `LICENSE.GPL-2.0.txt`。
+  - **魔改版引擎公开源码仓库**：<https://github.com/Lizabove/era-electron-maou-fork>
+  - **上游原版引擎仓库**：<https://gitgud.io/umaera/engine/era-electron>
+- **游戏剧本与内容（`game/` 目录下非引擎 SDK 部分）**：作为独立聚合的游戏内容随引擎分发，暂未声明开源许可证。
 - **运行时依赖**：整合包根目录下的 `LICENSE.electron.txt` 与 `LICENSES.chromium.html` 为 Electron 与 Chromium 的开源许可证文件。
 - **公开发行仓库**：
   - GitHub：<https://github.com/Lizabove/era-maou-rebuild-public-release>
