@@ -1,6 +1,6 @@
 # 魔王 Redux
 
-运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.3**，整合包已内置游戏内自动热更）。
+运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.4**，基于 `v1.2.3` Win64 底包内置游戏内自动热更）。
 
 > **成人内容提示**：本游戏包含成人向描写与调教内容，仅供成年人游玩。
 
@@ -9,7 +9,7 @@
 - **主发布页（GitHub Releases，推荐）**：<https://github.com/Lizabove/era-maou-rebuild-public-release/releases>
 - **镜像发布页（GitGud Releases）**：<https://gitgud.io/Lizabove/era-maou-rebuild-public-release/-/releases>
 
-> 请在 Releases 中下载对应版本的 `maou-redux-<版本号>-win-x64.zip` 完整试玩整合包，并可对照旁车 `.sha256` 文件校验包体完整性。
+> 请在 Releases 中下载最近的全量底包 `maou-redux-1.2.3-win-x64.zip` 完整试玩整合包，并可对照旁车 `.sha256` 文件校验包体完整性。**已有 `v1.2.3` 整合包的玩家**直接启动游戏即可在右上角静默热更至 `v1.2.4`；**新玩家**解压 `v1.2.3` 底包并启动游戏后同样会自动热更重启升级至 `v1.2.4`；如需离线手动替换，可前往 [热更仓库 Releases](https://github.com/Lizabove/era-maou-hotfix/releases/tag/v1.2.4) 下载补丁包与 `app.asar`。
 
 ---
 
@@ -33,7 +33,7 @@
 ### 操作与界面提示
 
 - **基础交互**：支持鼠标左键点击按钮，或使用键盘输入对应数字编号。
-- **快进台词与战报**：**长按鼠标右键**或**长按空格键**可连续快进对话、战斗播报与换日结算。
+- **快进与暂停播报**：**长按鼠标右键**或**长按空格键**可连续快进对话、战斗播报与换日结算；在自动轮播演出期间按 **`Space` 空格键**可暂停或恢复播报。
 - **悬停说明**：将鼠标悬停在带有说明的菜单项、道具或属性名称上，可直接查看效果、配方或解锁条件。
 
 ### 新手引导与游戏内百科
