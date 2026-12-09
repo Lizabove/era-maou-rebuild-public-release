@@ -1,6 +1,6 @@
 # 魔王 Redux
 
-运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.6**，Win64 完整整合包已内置修复后的游戏内自动热更器 `v5.0.0-maou.7`）。
+运行在 [EraElectron](https://gitgud.io/umaera/engine/era-electron) 引擎上的 era 类成人文字经营与调教游戏（当前版本 **v1.2.12**，Win64 完整整合包已内置新版全局弹窗热更器 `v5.0.0-maou.8`）。
 
 > **成人内容提示**：本游戏包含成人向描写与调教内容，仅供成年人游玩。
 
@@ -9,7 +9,7 @@
 - **主发布页（GitHub Releases，推荐）**：<https://github.com/Lizabove/era-maou-rebuild-public-release/releases>
 - **镜像发布页（GitGud Releases）**：<https://gitgud.io/Lizabove/era-maou-rebuild-public-release/-/releases>
 
-> 请在 Releases 中下载最新完整底包 `maou-redux-1.2.6-win-x64.zip` 完整试玩整合包，并可对照旁车 `.sha256` 文件校验包体完整性。本版整合包已内置修复版自动热更器（解决 Windows 打包版退出后冷替换未执行及方括号目录自启异常）；已有旧版存档可继续直接拷贝 `game/sav/` 继承，如需离线手动覆盖可前往 [热更仓库 v1.2.6](https://github.com/Lizabove/era-maou-hotfix/releases/tag/v1.2.6) 获取精简增量包与 `app.asar`。
+> 请在 Releases 中下载最新完整底包 `maou-redux-1.2.12-win-x64.zip` 完整试玩整合包，并可对照旁车 `.sha256` 文件校验包体完整性。本版整合包已汇总合入 `v1.2.7`–`v1.2.12` 全部新玩法、口上与缺陷修复，并升级全新全局热更进度弹窗（`v5.0.0-maou.8`）；已有 `v1.0.2` 起旧版存档可直接拷贝 `game/sav/` 无缝继承，如需离线手动覆盖也可前往 [热更仓库 v1.2.12](https://github.com/Lizabove/era-maou-hotfix/releases/tag/v1.2.12) 获取精简增量包与 `app.asar`。
 
 ---
 
